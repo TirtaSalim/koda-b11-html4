@@ -1,5 +1,3 @@
-# Layout Tabel dengan Tag Semantik HTML
+# mengganti layouting tabel dengan div-span dan positioning
 
-Proyek ini berisi contoh tata letak (*layout*) halaman web yang disusun menggunakan elemen `<table>` hanya dengan **HTML murni** tanpa CSS (`<style>` atau file `.css` eksternal) dan tanpa atribut `style`.
-
-![laycout tabel](image.png)
+![table](image.png)

@@ -4,42 +4,35 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>minitask html4</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <table border="1" width="100%" cellpadding="15" cellspacing="0">
-      <tr>
-        <td colspan="2" align="center">
-            <h1>Header</Header></h1>
-        </td>
-      </tr>
+    <div class="container">
+      <div class="header">
+        <span>Header</span>
+      </div>
 
-      <tr>
-        <td colspan="2" align="center">
-          <nav>
-          <h2> Nav</h2>
-          </nav>
-        </td>
-      </tr>
+      <div class="nav">
+        <span>Nav</span>
+      </div>
 
-      <tr>
-        <td width="70%" valign="top">
-            <h3>Section</h3>
+      <div class="main">
+        <div class="section">
+          <span>Section</span>
+          <hr />
+          <div class="article">
+            <span>Article</span>
+          </div>
+        </div>
 
-            <hr />
+        <div class="aside">
+          <span>Aside</span>
+        </div>
+      </div>
 
-              <h4>Article</h4>
-        </td>
-
-        <td width="30%" valign="top">
-            <h4>Aside</h4>
-        </td>
-      </tr>
-
-      <tr>
-        <td colspan="2" align="center">
-            <h5>Footer</h5>
-        </td>
-      </tr>
-    </table>
+      <div class="footer">
+        <span>Footer</span>
+      </div>
+    </div>
   </body>
 </html>
